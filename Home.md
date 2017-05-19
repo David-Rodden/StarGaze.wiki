@@ -4,5 +4,8 @@ This takes into account:
 * weather
 * time-of-day
 
-As it currently stands, the application can localize the user through geolocation. It can then pinpoint it on a map through the use of Leaflet. A test radius has been placed from this point, which will represent points of light pollution in the future.
-![](https://i.gyazo.com/462ac181879ebbfa4e9606b20cf76a26.png)
+The website can be accessed in its current state [here](https://rodden.000webhostapp.com/).
+
+As it currently stands, the application can localize the user through geolocation. It can then pinpoint it on a map through the use of Leaflet. The collected light pollution data is parsed and drawn on the map as circles with differing radiuses based on severity.
+
+![](https://i.gyazo.com/042eba8b5b591c226bee0e60d240dc53.png)
